@@ -12,6 +12,12 @@ blacklist:
   - "hd"
   - "addheads"
   - "about"
+  - "advancement"
+  - "addhead"
+  - "attribute"
+  - "kick"
+  - "banlist"
+  - "fasycrystal"
 
 # Command yang SELALU boleh walau tidak ada di daftar server (jarang dipakai).
 # Contoh: ketik label command yang ditangani plugin tanpa didaftarkan.
