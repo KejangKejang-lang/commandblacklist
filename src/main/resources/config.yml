@@ -1,0 +1,17 @@
+# Command yang di-blacklist untuk SEMUA pemain, termasuk OP:
+# dihilangkan dari saran tab dan diblokir saat diketik.
+# Akhiran * = cocok awalan; tanpa * = cocok persis. Huruf besar kecil diabaikan.
+blacklist:
+  - "sellandworth:*"
+  - "tab:setrank"
+  - "auction:*"
+  - "fastcrystal:*"
+  - "fastcrystals*"
+message:
+  text: "&cThis command does not exist"
+  action-bar: true
+  sound: true
+  # ganti pesan bawaan untuk command yang memang tidak ada
+  replace-unknown: true
+  # ganti pesan error argumen bawaan Minecraft (butuh ProtocolLib, opsional)
+  replace-argument-errors: true
