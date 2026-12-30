@@ -7,11 +7,24 @@ blacklist:
   - "auction:*"
   - "fastcrystal:*"
   - "fastcrystals*"
+  - "bukkit:*"
+  - "addheads:*"
+  - "hd"
+  - "addheads"
+  - "about"
+
+# Command yang SELALU boleh walau tidak ada di daftar server (jarang dipakai).
+# Contoh: ketik label command yang ditangani plugin tanpa didaftarkan.
+allow: []
+
 message:
   text: "&cThis command does not exist"
   action-bar: true
   sound: true
-  # ganti pesan bawaan untuk command yang memang tidak ada
+  # command tidak ada, salah huruf, atau pemain tidak punya permission
+  # = pesan di atas (menggantikan pesan bawaan)
+  deny-unknown-and-no-permission: true
+  # ganti juga pesan "Unknown command" bawaan
   replace-unknown: true
   # ganti pesan error argumen bawaan Minecraft (butuh ProtocolLib, opsional)
   replace-argument-errors: true
